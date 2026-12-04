@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-03T15:55:01.779Z",
+  "generatedAt": "2026-12-04T15:55:01.941Z",
   "source": "CC Switch SQLite",
   "backfillDays": 30,
-  "totalTokens": 328322486,
+  "totalTokens": 325729946,
   "models": [
     {
       "app": "claude",
@@ -67,12 +67,12 @@
     {
       "app": "pi",
       "model": "claude-opus-5-5",
-      "totalTokens": 12805672,
-      "inputTokens": 11,
-      "outputTokens": 165617,
-      "cacheReadTokens": 10868247,
-      "cacheCreationTokens": 1771797,
-      "requests": 359
+      "totalTokens": 10496651,
+      "inputTokens": 0,
+      "outputTokens": 163541,
+      "cacheReadTokens": 8957883,
+      "cacheCreationTokens": 1375227,
+      "requests": 337
     },
     {
       "app": "claude",
@@ -143,37 +143,9 @@
       "cacheReadTokens": 0,
       "cacheCreationTokens": 0,
       "requests": 9
-    },
-    {
-      "app": "pi",
-      "model": "deepseek-flash",
-      "totalTokens": 154421,
-      "inputTokens": 23712,
-      "outputTokens": 1813,
-      "cacheReadTokens": 128896,
-      "cacheCreationTokens": 0,
-      "requests": 7
-    },
-    {
-      "app": "pi",
-      "model": "unknown",
-      "totalTokens": 129098,
-      "inputTokens": 126381,
-      "outputTokens": 2717,
-      "cacheReadTokens": 0,
-      "cacheCreationTokens": 0,
-      "requests": 1
     }
   ],
   "dates": {
-    "2026-11-03": {
-      "totalTokens": 2592540,
-      "models": {
-        "pi:claude-opus-5-5": 2309021,
-        "pi:deepseek-flash": 154421,
-        "pi:unknown": 129098
-      }
-    },
     "2026-11-07": {
       "totalTokens": 609902,
       "models": {
