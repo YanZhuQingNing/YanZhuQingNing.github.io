@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-07T15:55:01.869Z",
+  "generatedAt": "2026-12-08T15:55:02.008Z",
   "source": "CC Switch SQLite",
   "backfillDays": 30,
-  "totalTokens": 325729946,
+  "totalTokens": 325120044,
   "models": [
     {
       "app": "claude",
@@ -116,16 +116,6 @@
     },
     {
       "app": "codex",
-      "model": "gpt-6.1-sol",
-      "totalTokens": 609902,
-      "inputTokens": 347899,
-      "outputTokens": 1523,
-      "cacheReadTokens": 260480,
-      "cacheCreationTokens": 0,
-      "requests": 11
-    },
-    {
-      "app": "codex",
       "model": "gpt-5.6-luna",
       "totalTokens": 454816,
       "inputTokens": 245952,
@@ -146,12 +136,6 @@
     }
   ],
   "dates": {
-    "2026-11-07": {
-      "totalTokens": 609902,
-      "models": {
-        "codex:gpt-6.1-sol": 609902
-      }
-    },
     "2026-05-21": {
       "totalTokens": 11244938,
       "models": {
